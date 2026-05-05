@@ -1,0 +1,12 @@
+extends layout
+
+block content
+  h1 Контрольная точка Fastify
+
+  p Сервер отдаёт Pug-шаблон, а клиентский JavaScript лежит в статике.
+
+  button#apiButton.button(type="button") сделать запрос на АПИ
+
+  nav.nav
+    a(href="/users") Список пользователей
+    a(href="/users/create") Создать пользователя

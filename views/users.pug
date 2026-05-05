@@ -1,0 +1,24 @@
+extends layout
+
+block content
+  h1 Список пользователей
+
+  if users.length
+    ul.users-list
+      each user in users
+        li.user-card
+          p
+            strong ID:
+            |  #{user.id}
+          p
+            strong Имя:
+            |  #{user.name}
+          p
+            strong Email:
+            |  #{user.email}
+  else
+    p Пользователей пока нет.
+
+  nav.nav
+    a.button(href="/users/create") Добавить пользователя
+    a(href="/") На главную
